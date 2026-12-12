@@ -201,19 +201,6 @@ A machine learning application exploring personalized destination recommendation
 
 ---
 
-<h2 align="center">04 &nbsp; EXPERIENCE</h2>
-
-### Frontend Development Intern — E-Katta Innovations
-
-<sub>June 2023 – July 2023</sub>
-
-- Worked on frontend development using HTML, CSS and Bootstrap.
-- Developed responsive web page layouts.
-- Performed UI debugging and layout adjustments.
-- Gained practical experience with collaborative development.
-
----
-
 <h2 align="center">05 &nbsp; ACHIEVEMENTS & CONTRIBUTIONS</h2>
 
 <div align="center">
@@ -231,12 +218,6 @@ A machine learning application exploring personalized destination recommendation
 <b>DIPEX 2026</b>
 <br/>
 <sub>Finalist</sub>
-</td>
-<td align="center" width="25%">
-<h2>75+</h2>
-<b>DSA Problems</b>
-<br/>
-<sub>LeetCode</sub>
 </td>
 <td align="center" width="25%">
 <h2>WOC</h2>
@@ -283,23 +264,6 @@ A machine learning application exploring personalized destination recommendation
 
 ---
 
-<h2 align="center">07 &nbsp; EDUCATION</h2>
-
-**B.Tech — Computer Science and Engineering**
-
-Dr. Babasaheb Ambedkar Technological University
-
-`Expected Graduation: July 2027` &nbsp; | &nbsp; `CGPA: 7.88 / 10`
-
-<br/>
-
-**Diploma — Computer Engineering**
-
-MGM's Polytechnic
-
-`Percentage: 88.51%`
-
----
 
 <!-- ===================== FOOTER ===================== -->
 
