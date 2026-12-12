@@ -1,110 +1,170 @@
-\<!-- PROFILE BANNER -->
+\<!-- ================= PROFILE BANNER ================= -->
 
 \<p align="center">
-&#x20; \<img src="assets/github-banner.png" width="100%" alt="Kishori Birari - Developer Portfolio Banner" />
+&#x20; \<img src="./github-banner.png" width="100%" alt="Kishori Birari - Developer"/>
 \</p>
 
-\<h1 align="center">Hey, I'm Kishori Birari 👋\</h1>
+\<h1 align="center">Kishori Birari\</h1>
 
 \<p align="center">
-&#x20; \<b>Java Backend Developer · Full-Stack Engineer · AI Enthusiast\</b>
-\</p>
-
-\<p align="center">
-&#x20; \<i>Building things. Learning continuously. Turning ideas into impact.\</i>
+&#x20; \<strong>Java Backend Developer | Full-Stack Engineer | AI Enthusiast\</strong>
 \</p>
 
 \<p align="center">
-&#x20; \<a href="YOUR_LINKEDIN_URL">LinkedIn\</a> \&nbsp;·\&nbsp;
-&#x20; \<a href="[https://github.com/Kishori-12](https://github.com/Kishori-12)">GitHub\</a> \&nbsp;·\&nbsp;
+&#x20; Building practical solutions through code, curiosity and continuous learning.
+\</p>
+
+\<p align="center">
+&#x20; \<a href="YOUR_LINKEDIN_URL">LinkedIn\</a> ·
+&#x20; \<a href="[https://github.com/Kishori-12](https://github.com/Kishori-12)">GitHub\</a> ·
 &#x20; \<a href="mailto\:YOUR_EMAIL">Email\</a>
 \</p>
 
 ---
 
-### `whoami`
+## 01 / ABOUT ME
 
-I'm a Computer Science undergraduate interested in building software that solves practical problems.
+I'm a final-year Computer Science undergraduate interested in backend engineering, full-stack development and applied AI.
 
-My current focus is backend engineering with Java and Spring Boot, while exploring full-stack development and applied machine learning.
+I enjoy understanding how software works beyond the interface — designing APIs, managing data, implementing workflows and building systems that solve real-world problems.
 
-I enjoy understanding how things work beneath the interface — from API design and database operations to authentication and recommendation systems.
+Currently focusing on:
+
+- Java and Spring Boot backend development.
+- REST API design and database management.
+- Data Structures and Algorithms using Java.
+- JavaScript and React fundamentals.
+- Exploring Machine Learning applications.
 
 ```java
-class Kishori {
+public class Kishori {
 
-    String focus = "Backend Engineering";
+    String primaryFocus = "Backend Engineering";
     String primaryLanguage = "Java";
 
-    String[] exploring = {
+    String[] currentlyExploring = {
         "Spring Boot",
         "System Design",
-        "JavaScript & React",
+        "React",
         "Machine Learning"
     };
 
-    String mindset = "Learn → Build → Improve";
+    String philosophy = "Learn. Build. Improve.";
 }
 ```
 
 ---
 
-### `what I build`
+## 02 / SELECTED PROJECTS
 
-| Project                   | What it does                                                                | Technologies                                    |
-| :------------------------ | :-------------------------------------------------------------------------- | :---------------------------------------------- |
-| **ApproveFlow**           | Employee leave management with multi-level approval workflows               | Java, Spring Boot, PostgreSQL, React            |
-| **CivicBridge**           | Connects government departments and startups through a seven-stage workflow | Java, JWT, REST APIs, React                     |
-| **Parivartan**            | AI-powered waste classification application                                 | React Native, Firebase, TensorFlow Lite, YOLOv8 |
-| **AI Travel Recommender** | Personalized destination recommendations using ML techniques                | Python, Flask, Scikit-learn                     |
+### 01. ApproveFlow
 
-**A few highlights:**
+**Leave Management & Approval System**
 
-- Implemented backend workflows and authentication functionality in CivicBridge.
-- Building an employee-to-manager-to-HR approval workflow in ApproveFlow.
-- Worked on computer vision models for waste classification in Parivartan.
-- Exploring hybrid recommendation systems for personalized travel discovery.
+A full-stack application implementing structured employee leave management with multi-level approval workflows.
+
+- Employee, Manager and HR roles.
+- Leave request and approval lifecycle.
+- Leave balance management.
+
+`Java` `Spring Boot` `PostgreSQL` `React`
+
+[View Repository →](https://github.com/Kishori-12/ApproveFlow)
+
+### 02. CivicBridge
+
+**Government–Startup Collaboration Platform**
+
+A platform connecting government departments with startups through a seven-stage collaboration workflow.
+
+- Worked on Java backend development.
+- Implemented JWT-based authentication.
+- Developed REST API functionality.
+
+`Java` `JWT` `REST APIs` `React`
+
+[View Repository →](https://github.com/ShraddhaPawar05/CivicBridge)
+
+### 03. Parivartan
+
+**AI-Powered Waste Classification**
+
+A mobile application using computer vision to support waste classification and segregation.
+
+- Worked with MobileNetV2 and YOLOv8.
+- Integrated TensorFlow Lite.
+- Worked on AI-powered waste classification.
+
+`React Native` `Firebase` `TensorFlow Lite` `YOLOv8`
+
+**Recognition:** Top 106 – Google Solution Challenge India 2026 | DIPEX 2026 Finalist.
+
+### 04. AI Travel Recommender
+
+**Personalized Travel Recommendation System**
+
+An intelligent travel recommendation platform exploring hybrid recommendation techniques and personalized destination discovery.
+
+- Content-based recommendation.
+- Collaborative filtering.
+- Personalized destination discovery.
+
+`Python` `Flask` `Scikit-learn` `Pandas`
+
+[View Repository →](https://github.com/Kishori-12/AI_Travel_Recommender)
 
 ---
 
-### `tech stack`
+## 03 / TECHNOLOGIES
 
-**Languages**
+\<p>\<strong>Languages\</strong>\</p>
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js](https://skillicons.dev/icons?i=java,python,js)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js](https://skillicons.dev/icons?i=java,python,js)" alt="Java Python JavaScript"/>
 \</p>
 
-**Backend & Database**
+\<p>\<strong>Backend & Databases\</strong>\</p>
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,hibernate,postgres,mysql,firebase](https://skillicons.dev/icons?i=spring,hibernate,postgres,mysql,firebase)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=spring,hibernate,postgres,mysql,firebase](https://skillicons.dev/icons?i=spring,hibernate,postgres,mysql,firebase)" alt="Spring Hibernate PostgreSQL MySQL Firebase"/>
 \</p>
 
-**Frontend & Tools**
+\<p>\<strong>Frontend & Tools\</strong>\</p>
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,git,github,vscode](https://skillicons.dev/icons?i=html,css,react,git,github,vscode)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,git,github,vscode](https://skillicons.dev/icons?i=html,css,react,git,github,vscode)" alt="HTML CSS React Git GitHub VS Code"/>
 \</p>
 
 ---
 
-### `outside the code`
+## 04 / BEYOND THE CODE
 
-- 🏆 Top 106 — Google Solution Challenge India 2026.
-- 🥇 DIPEX 2026 Finalist.
-- 🌱 Contributor — Winter of Code Social 2026.
-- 🧩 Solved 75+ LeetCode problems.
-- 📚 Currently strengthening DSA and backend development fundamentals.
-
----
-
-### `github activity`
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Kishori-12&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Kishori-12\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Kishori-12&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Kishori-12\&layout=compact\&theme=transparent\&hide_border=true)" /> \</p>
-
-\<p align="center">   \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Kishori-12&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Kishori-12\&theme=github-compact\&hide_border=true)" /> \</p>
+| Achievement                          | Recognition         |
+| ------------------------------------ | ------------------- |
+| Google Solution Challenge India 2026 | Top 106             |
+| DIPEX 2026                           | Finalist            |
+| Winter of Code Social 2026           | Contributor         |
+| LeetCode                             | 75+ Problems Solved |
 
 ---
 
-\<p align="center">   \<b>Still learning. Still building. Always curious.\</b>   \<br/>   \<sub>Thanks for stopping by! ✨\</sub> \</p>
+## 05 / GITHUB ACTIVITY
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Kishori-12&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=Kishori-12\&show_icons=true\&theme=github_dark\&hide_border=true)" height="165" alt="GitHub Statistics"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Kishori-12&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Kishori-12\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" alt="Most Used Languages"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Kishori-12&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Kishori-12\&theme=github-compact\&hide_border=true)" width="95%" alt="GitHub Contribution Activity"/>
+\</p>
+
+---
+
+## 06 / LET'S CONNECT
+
+Interested in software development, backend engineering, open-source collaboration and learning from other developers.
+
+\<p align="center">   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin)" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/Kishori-12](https://github.com/Kishori-12)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square\&logo=github)" alt="GitHub"/>   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
+
+\<p align="center">   \<sub>Still learning. Still building. Always curious.\</sub> \</p>
