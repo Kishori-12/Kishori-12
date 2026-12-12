@@ -201,38 +201,7 @@ A machine learning application exploring personalized destination recommendation
 
 ---
 
-<h2 align="center">05 &nbsp; ACHIEVEMENTS & CONTRIBUTIONS</h2>
-
-<div align="center">
-
-<table width="100%">
-<tr>
-<td align="center" width="25%">
-<h2>106</h2>
-<b>Google Solution Challenge</b>
-<br/>
-<sub>Top 106 · 2026</sub>
-</td>
-<td align="center" width="25%">
-<h2>🏆</h2>
-<b>DIPEX 2026</b>
-<br/>
-<sub>Finalist</sub>
-</td>
-<td align="center" width="25%">
-<h2>WOC</h2>
-<b>Winter of Code Social</b>
-<br/>
-<sub>2026 Contributor</sub>
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-<h2 align="center">06 &nbsp; GITHUB ANALYTICS</h2>
+<h2 align="center">04 &nbsp; GITHUB ANALYTICS</h2>
 
 <div align="center">
 
