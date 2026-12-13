@@ -170,32 +170,7 @@ A mobile application using computer vision to support waste classification and s
 <img src="https://img.shields.io/badge/DIPEX%202026-FINALIST-7C3AED?style=flat-square" alt="DIPEX Finalist"/>
 
 </td>
-<td width="50%" valign="top">
 
-<h3>04 / AI Travel Recommender</h3>
-
-<h4>Personalized Travel Recommendation System</h4>
-
-A machine learning application exploring personalized destination recommendations.
-
-**Key implementation areas**
-
-- Content-based recommendation.
-- Collaborative filtering concepts.
-- Data processing and analysis.
-- Flask-based application.
-
-**TECHNOLOGY**
-
-<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python"/>
-
-<br/><br/>
-
-<a href="https://github.com/Kishori-12/AI_Travel_Recommender">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="AI Travel Recommender repository"/>
-</a>
-
-</td>
 </tr>
 </table>
 
