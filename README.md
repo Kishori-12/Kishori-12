@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:090e1a,25:142d50,55:3730a3,80:6d28d9,100:0891b2&text=KISHORI%20BIRARI&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20JAVA%20%7C%20FULL-STACK&descSize=15&descAlignY=58&animation=twinkling&stroke=60a5fa&strokeWidth=1" width="100%" alt="Kishori Birari developer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:090e1a,25:142d50,55:3730a3,80:6d28d9,100:0891b2&text=KISHORI%20BIRARI&fontSize=52&fontColor=ffffff&&descSize=15&descAlignY=58&animation=twinkling&stroke=60a5fa&strokeWidth=1" width="100%" alt="Kishori Birari developer banner"/>
 
 
 <br/>
