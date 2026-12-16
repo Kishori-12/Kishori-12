@@ -214,17 +214,6 @@ A mobile application using computer vision to support waste classification and s
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:090e1a,35:142d50,70:3730a3,100:0891b2" width="100%" alt="Footer banner"/>
 
-<h3>CONTACT & COLLABORATION</h3>
-
-<a href="mailto:kishoribirari05@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-kishoribirari05%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-<a href="https://www.linkedin.com/in/kishori-birari">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<br/><br/>
 
 <sub>Software Development · Backend Engineering · Full-Stack Applications</sub>
 
